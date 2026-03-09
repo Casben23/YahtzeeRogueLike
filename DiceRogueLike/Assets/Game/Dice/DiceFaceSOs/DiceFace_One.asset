@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed6f2c4930972c145b15bb793ecb0ff4, type: 3}
+  m_Name: DiceFace_One
+  m_EditorClassIdentifier: Assembly-CSharp::DiceFaceSO
+  FaceMaterial: {fileID: 2100000, guid: b8179205512206d429d4bcdc7da345f3, type: 2}
+  FaceIcon: {fileID: 0}
+  BasePoints: 1
+  FaceType: 0
+  Description: Number 1
+  PipEffect: {fileID: 0}

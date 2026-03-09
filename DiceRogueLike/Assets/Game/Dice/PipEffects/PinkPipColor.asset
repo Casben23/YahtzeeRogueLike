@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cae1a150bb04326409fe94048862eafc, type: 3}
+  m_Name: PinkPipColor
+  m_EditorClassIdentifier: Assembly-CSharp::PinkPipEffectSO
+  Cost: 6
+  Name: Pink Color
+  EffectDescription: 'X1.5 If Only This Dice Is Scored '
+  PipColor: {r: 1, g: 0.6273585, b: 0.9608739, a: 0}
+  SprayCanPrefab: {fileID: 8436483472225667078, guid: 28cd8ee2d595e2f448ab9846bfd6b1a8, type: 3}
+  Multiply: 1.5

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899eb2e9963e5b44fb5653f73836041a, type: 3}
+  m_Name: ItemDataLookup
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDataLookupSO
+  DiceCustomizationItems:
+  - Rarity: 0
+    ItemAssets:
+    - {fileID: 11400000, guid: f321ece0932a9374688545ec09d0b679, type: 2}
+    - {fileID: 11400000, guid: 66d318c9e8276774eb28b1f35b9cf18d, type: 2}
+    - {fileID: 11400000, guid: 9972a01208b232045bd0fd9ee26d786d, type: 2}
+    - {fileID: 11400000, guid: a0bd0630c010b5d46b22ca94416ddd23, type: 2}
+    - {fileID: 11400000, guid: acb7d22b7492b26418e1d8aa74bf82ee, type: 2}
+    - {fileID: 11400000, guid: 1271e661453d4ba409ed7fd0dc1ee45e, type: 2}
+    - {fileID: 11400000, guid: 975734af524c9604fae4aae4fef62eec, type: 2}
+    - {fileID: 11400000, guid: bea42ea4813b449429bd719507042841, type: 2}
+    - {fileID: 11400000, guid: 0664388bbab5a3c45b675cc9474f0751, type: 2}
+    - {fileID: 11400000, guid: cea68db31d6bf08499303f8ce30b893d, type: 2}
+  - Rarity: 1
+    ItemAssets:
+    - {fileID: 11400000, guid: 2d67e2f658908674fb08428159df209f, type: 2}
+    - {fileID: 11400000, guid: a1a6c7318eeb16f46a61b739c1afd1b4, type: 2}
+    - {fileID: 11400000, guid: 9634f27b8aed181478f6f81bfb096762, type: 2}
+    - {fileID: 11400000, guid: 0a7c7a4c8adc2d4419d13c14fd2e5f2b, type: 2}
+    - {fileID: 11400000, guid: a97a511844b33ef47b4e7b25ba5462b4, type: 2}
+    - {fileID: 11400000, guid: 1e5ad7e4886822b45b9a6a188047a12d, type: 2}
+    - {fileID: 11400000, guid: 38360623aee661b4e9c282c57f8c3b53, type: 2}
+    - {fileID: 11400000, guid: 69951d810bf11b94b9ee55f90e31cf43, type: 2}
+  CharmEffectItems:
+  - Rarity: 0
+    ItemAssets:
+    - {fileID: 11400000, guid: 81f26bbc94a354a4e888411c7bfde71b, type: 2}
+    - {fileID: 11400000, guid: a885e0e73d65c8449923fb0023121e1e, type: 2}
+  - Rarity: 1
+    ItemAssets:
+    - {fileID: 11400000, guid: a94d4954377fd614c859f0688f7b7ad7, type: 2}
+  PipNumberMaterials:
+  - Value: 1
+    Material: {fileID: 2100000, guid: b8179205512206d429d4bcdc7da345f3, type: 2}
+  - Value: 2
+    Material: {fileID: 2100000, guid: aa45d5429481ae34bac42bae2f28c30b, type: 2}
+  - Value: 3
+    Material: {fileID: 2100000, guid: e8f6635385ccf6b418f54ab2715e8bd4, type: 2}
+  - Value: 4
+    Material: {fileID: 2100000, guid: 05791586b3b429f4387d0973f87371ce, type: 2}
+  - Value: 5
+    Material: {fileID: 2100000, guid: 241a7971ae0388a4d8211fa30ba0f353, type: 2}
+  - Value: 6
+    Material: {fileID: 2100000, guid: 88fe2aebb90069b4a8c1f62db1a1d364, type: 2}
+  - Value: 7
+    Material: {fileID: 2100000, guid: 685600f3d435e614b96f1369b27b56e0, type: 2}
+  - Value: 8
+    Material: {fileID: 2100000, guid: 31cf7364677b1f843951fd75ad7edb09, type: 2}
+  - Value: 9
+    Material: {fileID: 2100000, guid: 90a03c9d7ef0052469d677d589d37e85, type: 2}

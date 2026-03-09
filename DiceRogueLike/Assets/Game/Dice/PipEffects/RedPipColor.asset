@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ced693f7a1f854ba85e16c9fb24d71, type: 3}
+  m_Name: RedPipColor
+  m_EditorClassIdentifier: Assembly-CSharp::RedPipEffectSO
+  Cost: 4
+  Name: Red Color
+  EffectDescription: +3 Mult On Score
+  PipColor: {r: 1, g: 0, b: 0, a: 1}
+  SprayCanPrefab: {fileID: 8436483472225667078, guid: 28cd8ee2d595e2f448ab9846bfd6b1a8, type: 3}
+  MultAdd: 3

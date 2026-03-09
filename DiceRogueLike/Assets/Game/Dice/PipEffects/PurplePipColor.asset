@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7de580c84720ec941be2b7ad856131e2, type: 3}
+  m_Name: PurplePipColor
+  m_EditorClassIdentifier: Assembly-CSharp::PurplePipEffectSO
+  Cost: 6
+  Name: Purple Color
+  EffectDescription: X1.5 Points On Score
+  PipColor: {r: 0.46818545, g: 0, b: 0.764151, a: 0}
+  SprayCanPrefab: {fileID: 8436483472225667078, guid: 28cd8ee2d595e2f448ab9846bfd6b1a8, type: 3}
+  Multiply: 1.5

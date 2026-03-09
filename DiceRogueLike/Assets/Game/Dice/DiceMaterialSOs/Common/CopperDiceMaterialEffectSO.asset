@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0daf82a4c9670b943afc3556f9aff98a, type: 3}
+  m_Name: CopperDiceMaterialEffectSO
+  m_EditorClassIdentifier: Assembly-CSharp::CopperDiceMaterialEffectSO
+  Cost: 4
+  Rarity: 0
+  Name: Copper
+  EffectDescription: Retrigger dice if pip value is 1
+  Material: {fileID: 2100000, guid: 557fc9d7b89208643aa3ac92b63b29f2, type: 2}
+  MaterialVisualzier: {fileID: 6943277217753990311, guid: 07a212c8690126b408168a8e1cb17207, type: 3}

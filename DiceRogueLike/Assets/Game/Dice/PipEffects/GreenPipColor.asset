@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322c1f01cd610394d855f9d5a33dc0ba, type: 3}
+  m_Name: GreenPipColor
+  m_EditorClassIdentifier: Assembly-CSharp::GreenPipEffectSO
+  Cost: 4
+  Name: Green Color
+  EffectDescription: +1 Cash On Score
+  PipColor: {r: 0.15566039, g: 1, b: 0.24567932, a: 0}
+  SprayCanPrefab: {fileID: 8436483472225667078, guid: 28cd8ee2d595e2f448ab9846bfd6b1a8, type: 3}
+  CashToAdd: 1

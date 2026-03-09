@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc0dae6cf2e78c40a48f52557c5c55a, type: 3}
+  m_Name: GoldDiceMaterialSO
+  m_EditorClassIdentifier: Assembly-CSharp::GoldDiceMaterialSO
+  Cost: 6
+  Rarity: 1
+  Name: Gold
+  EffectDescription: Retriggers Dice
+  Material: {fileID: 2100000, guid: 95434ea8d4824544596573ed2db57d7c, type: 2}
+  MaterialVisualzier: {fileID: 6943277217753990311, guid: 07a212c8690126b408168a8e1cb17207, type: 3}
